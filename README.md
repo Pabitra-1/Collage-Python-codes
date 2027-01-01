@@ -1,4 +1,4 @@
- <div align="center">   python codes </div>
+ <div align="center">   Python codes </div>
  <hr>
 
 A collection of basic python programs demonstrating fundamental array operations and algorithms.
